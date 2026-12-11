@@ -25,7 +25,7 @@ Four files, none of which need a Hugging Face account. The links are on the [Mod
 
 ## Your first object
 
-1. Choose the **idol** UI preset and the `idol_fp16` checkpoint
+1. Choose the **Idol** UI preset (**idol** on an older Forge Neo) and the `idol_fp16` checkpoint
 2. Under **VAE / Text Encoder**, select all three: `dino_v3_vit_h_bf16`, `flux2-vae` and `idol_decoder_fp16`. The panel says *All the files are selected* when they are in place
 3. Go to **img2img** and drop in a picture of one object
 4. In the **Idol** panel, choose the **Idol input**: *Render or generated image*, or *Photo*

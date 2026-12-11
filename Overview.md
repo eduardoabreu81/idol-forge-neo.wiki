@@ -14,7 +14,7 @@ Every option tested so far, rated from 1 to 5 for **quality** and for **speed**,
 
 | Option | Quality | Speed | Notes |
 | --- | --- | --- | --- |
-| **50 steps, CFG 4** (the idol preset) | 🟦🟦🟦🟦🟦 | 🟧🟧 | The reference: the sharpest result, the most faithful colours |
+| **50 steps, CFG 4** (the Idol preset) | 🟦🟦🟦🟦🟦 | 🟧🟧 | The reference: the sharpest result, the most faithful colours |
 | **Idol Turbo, 5 steps** | 🟩🟩🟩🟩 | 🟦🟦🟦🟦🟦 | A good shape, softer, with paler colours |
 
 ## File types

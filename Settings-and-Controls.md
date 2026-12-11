@@ -39,7 +39,7 @@ The three file types:
 | **Schedule type** | Simple, the preset's |
 | **Sampling steps** | 50, or 5 with Idol Turbo. Fewer are faster and lose detail |
 | **CFG** | 4, or 1 with Idol Turbo. It is what the Idol SDK calls guidance 3: the SDK writes `(1 + w) * cond - w * uncond` |
-| **Shift** | 3, on the idol preset's slider |
+| **Shift** | 3, on the Idol preset's slider (**idol** on an older Forge Neo) |
 | **Seed** | The same seed gives the same object, byte for byte |
 
 ## What Idol ignores
