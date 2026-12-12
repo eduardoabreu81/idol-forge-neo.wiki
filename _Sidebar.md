@@ -15,5 +15,6 @@
 - [Troubleshooting](https://github.com/eduardoabreu81/idol-forge-neo/wiki/Troubleshooting)
 - [Technical Details](https://github.com/eduardoabreu81/idol-forge-neo/wiki/Technical-Details)
 - [Roadmap](https://github.com/eduardoabreu81/idol-forge-neo/wiki/Roadmap)
+- [Changelog](https://github.com/eduardoabreu81/idol-forge-neo/wiki/Changelog)
 
 [Repository](https://github.com/eduardoabreu81/idol-forge-neo) · [Issues](https://github.com/eduardoabreu81/idol-forge-neo/issues)
