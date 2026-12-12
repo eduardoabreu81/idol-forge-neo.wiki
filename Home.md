@@ -23,6 +23,7 @@ Turn **one picture of an object into a 3D Gaussian splat** with [Idol](https://h
 | Which files and settings | The [Overview](https://github.com/eduardoabreu81/idol-forge-neo/wiki/Overview) rates every tested option from 1 to 5 |
 | See what it can do | [Examples](https://github.com/eduardoabreu81/idol-forge-neo/wiki/Examples) |
 | Something went wrong | [Troubleshooting](https://github.com/eduardoabreu81/idol-forge-neo/wiki/Troubleshooting) |
+| What changed in each version | [Changelog](https://github.com/eduardoabreu81/idol-forge-neo/wiki/Changelog) |
 
 ## What to expect
 
