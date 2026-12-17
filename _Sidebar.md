@@ -8,6 +8,7 @@
 - [Getting Started](https://github.com/eduardoabreu81/idol-forge-neo/wiki/Getting-Started)
 - [Settings and Controls](https://github.com/eduardoabreu81/idol-forge-neo/wiki/Settings-and-Controls)
 - [Examples](https://github.com/eduardoabreu81/idol-forge-neo/wiki/Examples)
+- [Idol on reForge](https://github.com/eduardoabreu81/idol-forge-neo/wiki/reForge)
 
 **Reference**
 

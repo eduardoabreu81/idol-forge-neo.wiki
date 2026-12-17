@@ -2,6 +2,12 @@
 
 See also the [releases](https://github.com/eduardoabreu81/idol-forge-neo/releases).
 
+## v0.3.0 - Runs On reForge
+
+- **Runs on reForge** - the same install now also works on [reForge](https://github.com/Panchovix/stable-diffusion-webui-reForge) (Panchovix, Gradio 6), in a tab of its own called **Idol**: the same options, Idol Turbo, the three file types, the 3D viewer and turning the finished object. No reForge file is changed
+- **Finds its files by itself on reForge** - nothing to pick: the tab looks in the model folders, tells you which files it found and which are missing
+- **Forge Neo unchanged** - the same objects as v0.2.0, byte for byte
+
 ## v0.2.0 - Forge Neo's New Presets
 
 - **Works with Forge Neo's new UI presets** - after Forge Neo's [presets update](https://github.com/Haoming02/sd-webui-forge-classic/pull/1680) the extension stayed disabled; it now loads on the new Forge Neo and on older ones. The preset is now called **Idol** and shows in Forge's **Preset Editor** (Settings > System), where you can change it
