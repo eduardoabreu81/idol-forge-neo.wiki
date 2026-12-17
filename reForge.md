@@ -35,7 +35,7 @@ The objects are saved in `outputs/3d`, with the JSON file of their settings.
 - With the same picture, settings and seed, the object is nearly the same. Small parts the picture does not show can differ
 - **Idol Turbo** is softer on both
 - With a transparent PNG, the cut-out is used as it is on both: a hole in it becomes a hole in the object
-- An object takes 45 to 75 seconds on an A40 at 50 steps, and about 10 seconds with Idol Turbo. It has not been tried on an 8 GB card on reForge yet
+- An object takes 45 to 75 seconds on an A40 at 50 steps, and about 10 seconds with Idol Turbo. With the card limited to 8 GB it used up to 4.8 GB, and took 84 seconds
 
 ## API
 
